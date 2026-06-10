@@ -1,7 +1,7 @@
 import React from 'react';
 import MovieCard from './MovieCard';
 
-function MovieList({ movies }) {
+function MovieList({ movies, onMovieClick }) {
   if (!movies.length) {
     return <p className="empty-state">No movies match your filters yet.</p>;
   }
